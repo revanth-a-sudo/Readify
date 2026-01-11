@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse our extensive collection of books across multiple genres">
+
+    <title>Book Catalog - Readify</title>
+
+    <!-- Font Awesome -->
+    <script src="https://use.fontawesome.com/be1ba39dfe.js"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/product.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">📚 Readify</div>
+        <ul class="nav-right">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#Adventure">Adventure</a></li>
+            <li><a href="#Thriller">Thriller</a></li>
+            <li><a href="#Romantic">Romantic</a></li>
+            <li><a href="#Comedy">Comedy</a></li>
+        </ul>
+    </nav>
+
+    <div class="section-body">
+        <!-- Sidebar Navigation -->
+        <div class="vertical-nav">
+            <ul>
+                <h4>📖 Categories</h4>
+                <li><a href="#Adventure">Adventure</a></li>
+                <li><a href="#Thriller">Thriller</a></li>
+                <li><a href="#Romantic">Romantic</a></li>
+                <li><a href="#Comedy">Comedy</a></li>
+            </ul>
+        </div>
+
+        <!-- Main Gallery -->
+        <div class="gallery-main">
+            <!-- Adventure Section -->
+            <section id="Adventure" class="category-section">
+                <h2>Adventure</h2>
+                <div class="gallery">
+                    <div class="image-holder">
+                        <a href="#">
+                            <img src="./images/adventure_book_1_1767689192347.png" alt="Mountain Quest">
+                        </a>
+                        <div class="desc">
+                            <strong>Mountain Quest</strong><br>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star-half-o"></i>
+                                <span class="rating-text">4.5</span>
+                            </div>
+                            Price: ₹299
+                            <br>
+                            <i class="fa fa-shopping-cart cart-icon" aria-hidden="true" title="Add to Cart"></i>
+                            <button onclick="addToCart('Mountain Quest', 299)">Buy</button>
+                        </div>
+                    </div>
+
+                    <div class="image-holder">
+                        <a href="#">
+                            <img src="./images/adventure_book_2_1767689211049.png" alt="Treasure Hunt">
+                        </a>
+                        <div class="desc">
+                            <strong>Treasure Hunt</strong><br>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <span class="rating-text">5.0</span>
+                            </div>
+                            Price: ₹349
+                            <br>
+                            <i class="fa fa-shopping-cart cart-icon" aria-hidden="true" title="Add to Cart"></i>
+                            <button onclick="addToCart('Treasure Hunt', 349)">Buy</button>
+                        </div>
+                    </div>
+
+                    <div class="image-holder">
+                        <a href="#">
+                            <img src="./images/adventure_book_3_1767689226083.png" alt="Lost Temple">
+                        </a>
+                        <div class="desc">
+                            <strong>Lost Temple</strong><br>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star-o"></i>
+                                <span class="rating-text">4.0</span>
+                            </div>
+                            Price: ₹279
+                            <br>
+                            <i class="fa fa-shopping-cart cart-icon" aria-hidden="true" title="Add to Cart"></i>
+                            <button onclick="addToCart('Lost Temple', 279)">Buy</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Thriller Section -->
+            <section id="Thriller" class="category-section">
+                <h2>Thriller</h2>
+                <div class="gallery">
+                    <div class="image-holder">
+                        <a href="#">
+                            <img src="./images/thriller_book_1_1767689244363.png" alt="Dark City">
+                        </a>
+                        <div class="desc">
+                            <strong>Dark City</strong><br>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star-half-o"></i>
+                                <span class="rating-text">4.5</span>
+                            </div>
+                            Price: ₹329
+                            <br>
+                            <i class="fa fa-shopping-cart cart-icon" aria-hidden="true" title="Add to Cart"></i>
+                            <button onclick="addToCart('Dark City', 329)">Buy</button>
+                        </div>
+                    </div>
+
+                    <div class="image-holder">
+                        <a href="#">
+                            <img src="./images/thriller_book_2_1767689276981.png" alt="Silent Witness">
+                        </a>
+                        <div class="desc">
+                            <strong>Silent Witness</strong><br>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <span class="rating-text">5.0</span>
+                            </div>
+                            Price: ₹299
+                            <br>
+                            <i class="fa fa-shopping-cart cart-icon" aria-hidden="true" title="Add to Cart"></i>
+                            <button onclick="addToCart('Silent Witness', 299)">Buy</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Romantic Section -->
+            <section id="Romantic" class="category-section">
+                <h2>Romantic</h2>
+                <div class="gallery">
+                    <div class="image-holder">
+                        <a href="#">
+                            <img src="./images/romantic_book_1_1767689313029.png" alt="Sunset Love">
+                        </a>
+                        <div class="desc">
+                            <strong>Sunset Love</strong><br>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star-half-o"></i>
+                                <span class="rating-text">4.5</span>
+                            </div>
+                            Price: ₹249
+                            <br>
+                            <i class="fa fa-shopping-cart cart-icon" aria-hidden="true" title="Add to Cart"></i>
+                            <button onclick="addToCart('Sunset Love', 249)">Buy</button>
+                        </div>
+                    </div>
+
+                    <div class="image-holder">
+                        <a href="#">
+                            <img src="./images/romantic_book_2_1767689348238.png" alt="Paris Dreams">
+                        </a>
+                        <div class="desc">
+                            <strong>Paris Dreams</strong><br>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <span class="rating-text">5.0</span>
+                            </div>
+                            Price: ₹279
+                            <br>
+                            <i class="fa fa-shopping-cart cart-icon" aria-hidden="true" title="Add to Cart"></i>
+                            <button onclick="addToCart('Paris Dreams', 279)">Buy</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Comedy Section -->
+            <section id="Comedy" class="category-section">
+                <h2>Comedy</h2>
+                <div class="gallery">
+                    <div class="image-holder">
+                        <a href="#">
+                            <img src="./images/comedy_book_1_1767689388817.png" alt="Laugh Out Loud">
+                        </a>
+                        <div class="desc">
+                            <strong>Laugh Out Loud</strong><br>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star-o"></i>
+                                <span class="rating-text">4.0</span>
+                            </div>
+                            Price: ₹229
+                            <br>
+                            <i class="fa fa-shopping-cart cart-icon" aria-hidden="true" title="Add to Cart"></i>
+                            <button onclick="addToCart('Laugh Out Loud', 229)">Buy</button>
+                        </div>
+                    </div>
+
+                    <div class="image-holder">
+                        <a href="#">
+                            <img src="./images/comedy_book_2_1767689409197.png" alt="Funny Stories">
+                        </a>
+                        <div class="desc">
+                            <strong>Funny Stories</strong><br>
+                            <div class="rating">
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star"></i>
+                                <i class="fa fa-star-half-o"></i>
+                                <span class="rating-text">4.5</span>
+                            </div>
+                            Price: ₹199
+                            <br>
+                            <i class="fa fa-shopping-cart cart-icon" aria-hidden="true" title="Add to Cart"></i>
+                            <button onclick="addToCart('Funny Stories', 199)">Buy</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <br>
+            <div style="text-align: center;">
+                <a href="index.html" class="btn">
+                    <i class="fa fa-arrow-left" aria-hidden="true"></i> Back to Home
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/product.js"></script>
+</body>
+
+</html>
